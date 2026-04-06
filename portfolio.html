@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="portfolio.css">
+  <meta name="theme-color" content="#4CAF50">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <div class="logo">MyPortfolio</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#about">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Hello, I'm Tobey</h1>
+      <p>Frontend Developer & Designer</p>
+      <a href="#about" class="btn">Hire Me</a>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <img src="profile.jpg" alt="Profile Picture" class="profile-pic">
+    <h2>About Me</h2>
+    <p>Passionate web developer skilled in creating responsive and engaging websites.</p>
+  </section>
+
+  <section id="portfolio" class="portfolio">
+  <h2>My Projects</h2>
+  <div class="projects">
+    <button class="card" onclick="showImage('sampleproj1.jpg')">Sample Project 1</button>
+  </div>
+</section>
+
+  <div>
+    <img id="preview" src="sampleproj1.jpg" alt="">
+  </div>
+
+  <script>
+    function showImage(file) {
+      let img = document.getElementById("preview");
+      img.src = file;
+      img.style.display = "block";
+    }
+
+        if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('service-worker.js')
+        .then(() => console.log('Service Worker Registered'))
+        .catch(error => console.log('Error:', error));
+    }
+  </script>
+
+  <footer>
+    <p>© 2025 MyPortfolio | Contact: tobey0111@gmail.com</p>
+  </footer>
+
+</body>
+</html>
